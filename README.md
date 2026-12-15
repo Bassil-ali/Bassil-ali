@@ -18,4 +18,4 @@
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=bassil-ali&show_icons=true&locale=en&layout=compact" alt="bassil-ali" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=bassil-ali&show_icons=true&locale=en&include_all_commits=true" alt="bassil-ali" /></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=bassil-ali&show_icons=true&locale=en" alt="bassil-ali" /></p>
